@@ -67,14 +67,14 @@
     "leva": "^0.10.0",
     "lodash.debounce": "^4.0.8",
     "motion": "^11.15.0",
-    "next": "^14.2.21",
-    "next-mdx-remote": "5.0.0",
+    "next": "^15.5.18",
+    "next-mdx-remote": "6.0.0",
     "next-seo": "6.6.0",
     "openai": "^4.77.0",
     "postprocessing": "^6.36.4",
     "prism-react-renderer": "^2.4.1",
-    "prismjs": "^1.29.0",
-    "qs": "6.13.1",
+    "prismjs": "^1.30.0",
+    "qs": "6.15.2",
     "raw-loader": "^4.0.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -85,7 +85,7 @@
     "three": "^0.170.0",
     "unist-util-find-after": "5.0.0",
     "unist-util-visit": "5.0.0 ",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@next/bundle-analyzer": "14.2.20",
@@ -111,13 +111,13 @@
     "eslint-plugin-react-hooks": "^5.1.0",
     "is-ci-cli": "2.2.0",
     "jsdom": "^25.0.1",
-    "playwright": "1.17.1",
+    "playwright": "1.55.1",
     "playwright-core": "1.17.1",
     "playwright-webkit": "^1.40.1",
     "prettier": "^3.2.5",
     "progress": "^2.0.3",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.8"
+    "vitest": "^3.2.6"
   },
   "license": "MIT",
   "repository": {
